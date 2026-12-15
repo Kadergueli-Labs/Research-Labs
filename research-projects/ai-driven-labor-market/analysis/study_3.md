@@ -49,3 +49,4 @@ Because core worker skill sets undergo rapid disruption—with an estimated 39% 
 
 * **Metacognition ("Learning to Learn"):** Build self-awareness of one's own learning processes, normalizing iterative experimentation and learning from failure[52].
 * **Growth Mindset and Adaptability:** Cultivate resilience, agility, and cognitive flexibility to pivot across emerging roles as automated systems restructure job tasks[50].
+* **Modular and Self-Directed Reskilling:** Leverage flexible learning pathways—including online course platforms (e.g., MOOCs), microcredentials, and industry certifications—to continuously refresh technical competencies and align with evolving labor market demands[45].
